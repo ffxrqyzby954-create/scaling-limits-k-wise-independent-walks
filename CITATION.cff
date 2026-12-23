@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the paper archived on Zenodo."
+title: "Scaling limits of stationary walks with k-wise independent steps"
+authors:
+  - family-names: Liu
+    given-names: Zhouding
+doi: "10.5281/zenodo.25565942"
+url: "https://zenodo.org/records/25565942"
+preferred-citation:
+  type: generic
+  title: "Scaling limits of stationary walks with k-wise independent steps"
+  authors:
+    - family-names: Liu
+      given-names: Zhouding
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25565942"
+  url: "https://doi.org/10.5281/zenodo.25565942"
